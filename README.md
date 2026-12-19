@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+internal+ERP+and+operations+platforms;Designing+reliable+workflow+and+KPI+automations;Shipping+secure+APIs+with+auditability+and+access+controls" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1400&color=0284C7&center=true&vCenter=true&width=720&lines=Building+internal+ERP+and+operations+platforms;Designing+reliable+workflow+and+KPI+automations;Shipping+secure+APIs+with+auditability+and+access+controls" alt="Typing SVG" />
   </a>
 </p>
 
@@ -108,12 +108,8 @@ I am a **Systems Builder at [Romega Solutions](https://www.romega-solutions.com/
 ## GitHub Activity & Metrics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jduane27&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0b1220&title_color=38bdf8&icon_color=2dd4bf&text_color=cbd5e1" alt="Duane Vargas GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=jduane27&hide_border=true&theme=tokyonight&background=0b1220&ring=38bdf8&fire=2dd4bf&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="Duane Vargas GitHub Streak" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jduane27&layout=compact&hide_border=true&theme=tokyonight&bg_color=0b1220&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jduane27&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0b1220&title_color=38bdf8&icon_color=2dd4bf&text_color=f1f5f9" alt="Duane Vargas GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=jduane27&hide_border=true&background=0b1220&ring=38bdf8&fire=2dd4bf&currStreakLabel=38bdf8&currStreakNum=f8fafc&sideNums=f8fafc&sideLabels=e2e8f0&dates=94a3b8" alt="Duane Vargas GitHub Streak" />
 </p>
 
 ---
